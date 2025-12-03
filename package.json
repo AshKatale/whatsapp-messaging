@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-bulk-message",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev" : "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "twilio": "^4.10.0",
+    "body-parser": "^1.20.2"
+  }
+}
